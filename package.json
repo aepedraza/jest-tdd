@@ -1,0 +1,29 @@
+{
+  "name": "jest-tdd",
+  "version": "1.0.0",
+  "type": "module",
+  "description": "Sample project about TDD using Jest",
+  "main": "index.js",
+  "scripts": {
+    "dev": "nodemon server.js",
+    "test": "jest --watchAll"
+  },
+  "keywords": [
+    "tdd",
+    "jest"
+  ],
+  "author": "Alvaro Pedraza",
+  "license": "ISC",
+  "dependencies": {
+    "axios": "^1.13.2",
+    "express": "^5.2.1",
+    "nodemon": "^3.1.11",
+    "ts-node": "^10.9.2"
+  },
+  "devDependencies": {
+    "@babel/preset-env": "^7.28.6",
+    "@types/jest": "^30.0.0",
+    "jest": "^30.2.0",
+    "supertest": "^7.2.2"
+  }
+}
